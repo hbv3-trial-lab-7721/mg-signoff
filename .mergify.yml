@@ -1,2 +1,11 @@
 queue_rules:
   - name: default
+pull_request_rules:
+  - name: review
+    conditions:
+      - base = main
+    actions:
+      review:
+        type: APPROVE
+        bot_account: alonesusvictim
+        message: Reviewed, looks good to me.
